@@ -40,41 +40,6 @@ I'm a Computer Science Engineering student at **PSG Institute of Technology and 
 
 ---
 
-## 🚀 Featured Projects
-
-### 🏛️ AI-Supported Club Event Management System
-
-An intelligent event management platform designed for educational institutions that streamlines event planning, approvals, registrations, and participant engagement with AI-assisted features.
-
-**Tech Stack:** React.js • FastAPI • PostgreSQL • AI Integration
-
----
-
-### 🚑 EROS – Emergency Response Optimization System
-
-A real-time emergency response platform that optimizes incident reporting, resource allocation, and emergency coordination to improve response efficiency.
-
-**Tech Stack:** React.js • Node.js • Express.js • MySQL • WebSockets
-
----
-
-### 🩺 AI-Powered Liver Disease Diagnosis
-
-An AI-driven clinical decision support system that assists in liver disease diagnosis using machine learning models and intelligent workflows.
-
-**Tech Stack:** Python • FastAPI • Machine Learning • React.js
-
----
-
-## 🌱 Currently Learning
-
-* Artificial Intelligence & LLM Applications
-* Cloud Computing
-* Scalable Backend Systems
-* SaaS Product Development
-
----
-
 ## 📫 Connect With Me
 
 📧 **Email:** [vishwapriyan142007@gmail.com](mailto:vishwapriyan142007@gmail.com)
